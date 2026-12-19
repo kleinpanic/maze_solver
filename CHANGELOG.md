@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Document build prerequisites and smoke test, correct CI claims
+- Bump source-map-js to 1.2.2 (GHSA-68fv-2mgg-jv7q)
+- Reject maze dimensions below 3 with a usage error
+- Keep web port fallback within 1-65535 and validate --port
+- Import GUI lazily so tui, web and catalog run without Tkinter
+
 ## 0.2.20
 
 - Added GitHub Wiki source under `docs/wiki` with architecture, algorithm,
