@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add Dependabot config for GitHub Actions, pip, and npm (weekly)
 - Document build prerequisites and smoke test, correct CI claims
 - Bump source-map-js to 1.2.2 (GHSA-68fv-2mgg-jv7q)
 - Reject maze dimensions below 3 with a usage error
